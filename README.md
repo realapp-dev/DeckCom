@@ -6,7 +6,7 @@ DeckCom PC 컴패니언은 Windows PC에서 실행되는 전체 기능판입니�
 
 ## 다운로드와 설치
 
-1. [최신 릴리스](https://github.com/PARKYANGJIN/DeckCom/releases/latest)에서 `DeckCom-Setup-1.0.0.exe`를 받습니다.
+1. [최신 릴리스](https://github.com/realapp-dev/DeckCom/releases/latest)에서 `DeckCom-Setup-1.0.0.exe`를 받습니다.
 2. 설치 파일을 실행합니다. 관리자 권한이 필요합니다.
 3. Windows SmartScreen이 "Windows의 PC 보호" 화면을 띄우면 **추가 정보**를 누른 뒤 **실행**을 누릅니다. 설치 파일에 코드 서명 인증서가 없어서 이 안내가 나올 수 있습니다.
 4. 설치 위치는 `C:\Program Files\DeckCom` 입니다. 시작 메뉴에 DeckCom 바로 가기가 생기고, 바탕 화면 바로 가기는 선택할 수 있습니다.
